@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" data-theme="duel">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sanjay R. | Developer Portfolio</title>
+<meta name="description" content="Portfolio of Sanjay R., a final-year Computer Technology student focused on front-end development and responsive web design.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="duel.css"><link rel="stylesheet" href="portfolio.css"><link rel="stylesheet" href="editions.css"><link rel="stylesheet" href="battle.css"><script defer src="main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<section class="duel" id="duel" aria-labelledby="duel-heading">
+ <div class="duel-set" aria-hidden="true">
+  <div class="duel-grid"></div>
+  <div class="duelist iron"><div class="base"></div><div class="ascended"></div></div>
+  <div class="duelist doom"><div class="base"></div><div class="ascended"></div></div>
+  <div class="duel-beam iron-beam"></div><div class="duel-beam doom-beam"></div>
+  <div class="duel-core"></div><div class="duel-impact"></div><div class="duel-debris"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i></div>
+  <div class="duel-vignette"></div>
+  <div class="battle-fx" aria-hidden="true">
+   <i class="forge-ring stark-orbit"></i><i class="repulsor-shot"></i>
+   <svg class="doom-seal" viewBox="0 0 200 200" fill="none" stroke="currentColor">
+    <g class="seal-orbit"><circle cx="100" cy="100" r="88" stroke-width="2" stroke-dasharray="6 6"/><circle cx="100" cy="100" r="78" stroke-width="1.3"/><path d="m100 18 71 123H29Zm0 164L29 59h142Z" stroke-width="1.8"/></g>
+    <circle cx="100" cy="100" r="46" stroke-width="1.5"/><path d="m100 67 33 33-33 33-33-33Z" stroke-width="2"/>
+   </svg>
+   <i class="doom-wave"></i><i class="doom-wave"></i><i class="doom-wave"></i>
+  </div>
+ </div>
+ <div class="duel-head">
+  <p class="duel-kicker"><img src="sanjay-profile.webp" width="22" height="22" alt=""> R.S. / INTERACTION LAB</p>
+  <h1 id="duel-heading">Choose your side.</h1>
+  <p class="duel-subtitle">Choose a rival to unlock their final form.</p>
+ </div>
+ <div class="duel-controls">
+  <button type="button" class="duel-pick pick-iron" data-fighter="iron"><span>STARK</span><strong>Iron Man</strong><small>Superior Armor</small></button>
+  <span class="duel-vs" aria-hidden="true">VS</span>
+  <button type="button" class="duel-pick pick-doom" data-fighter="doom"><span>LATVERIA</span><strong>Doctor Doom</strong><small>God Emperor</small></button>
+ </div>
+ <div class="duel-status" role="status" aria-live="polite"></div>
+ <div class="duel-foot"><button type="button" id="duel-skip">Back to portfolio</button><button type="button" id="finish-now" hidden>Skip animation</button><a href="?view=interview">Open interview view</a></div>
+
+</section>
+
+<header class="top wrap">
+<a class="mark" href="#main" aria-label="Sanjay R., home">R<span>.</span>S</a>
+<nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="edition-control" hidden><label for="edition">Theme</label><select id="edition" aria-label="Portfolio theme"><option value="">Original</option><option value="iron">Stark</option><option value="doom">Doom</option></select></div>
+<button class="theme motion" type="button" aria-label="Pause motion" title="Pause motion" hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h4l2-5 4 11 4-11 2 5h4"/></svg><span class="motion-label">Pause motion</span></button>
+</header>
+<main id="main">
+<div class="interview-bar wrap"><div><h1>Sanjay R. · UI/UX Portfolio</h1><p>Case studies and project contributions</p></div><a href="./">Back to portfolio</a></div>
+<section class="page-hero wrap" aria-labelledby="hero-title">
+  <div class="hero-message">
+    <p class="edition-stamp" aria-live="polite" hidden></p>
+    <p class="eyebrow">SANJAY R. <span class="hero-sep">/</span> UI/UX &amp; FRONT-END</p>
+    <h1 id="hero-title" tabindex="-1">Design that’s<br>easy to <em>use.</em></h1>
+    <p class="hero-summary">I’m a final-year Computer Technology student. I design and build web interfaces, from a cinematic character wiki to a voice-powered lookup tool.</p>
+    <div class="actions"><a class="button primary" href="#work">View my work</a><a class="button ghost" href="?view=interview">Interview view</a></div>
+  </div>
+  <figure class="identity-panel">
+    <div class="identity-photo"><img src="sanjay-profile.webp" width="480" height="480" alt="Sanjay R." fetchpriority="high"></div>
+    <figcaption><strong>Sanjay R.</strong><span>B.Tech Computer Technology<br>Bannari Amman Institute of Technology</span></figcaption>
+  </figure>
+</section>
+<section id="work" class="work wrap" aria-labelledby="work-title">
+<div class="section-head"><div><p class="eyebrow">SELECTED WORK</p><h2 id="work-title">Projects</h2></div><p>A closer look at what I designed, built, and would improve next.</p></div>
+<section class="ux-case" id="cinematic-wiki-case" aria-labelledby="ux-wiki-title">
+<div class="ux-case-header"><div><p class="eyebrow">FEATURED UX CASE STUDY</p><h3 id="ux-wiki-title">A bigger tap target for character profiles</h3></div><p>How I refined the Cinematic Wiki character list without changing its visual identity.</p></div>
+<div class="ux-compare" aria-label="Simplified illustration of the old and new card designs">
+<div class="ux-example before"><span class="ux-caption">Before · separate button</span><div class="ux-demo"><span class="ux-thumbnail" aria-hidden="true">I</span><div><strong>Iron Man</strong><span>Marvel</span></div><span class="ux-illustrated-button">Profile</span></div></div>
+<div class="ux-example after"><span class="ux-caption">After · entire card opens</span><div class="ux-demo"><span class="ux-thumbnail" aria-hidden="true">I</span><div><strong>Iron Man</strong><span>Marvel</span></div><span class="ux-illustrated-focus" aria-hidden="true">↗</span></div></div>
+</div>
+<dl class="ux-decisions">
+<div><dt>Problem</dt><dd>Opening a profile depended on a small, separate control inside each card.</dd></div>
+<div><dt>Design choice</dt><dd>I removed the extra button and made the full card respond to a tap or click. I kept the character names visible and the original universe themes intact.</dd></div>
+<div><dt>Accessibility</dt><dd>Keyboard users can open the same card with Enter or Space. On smaller screens, the cards reflow into fewer columns.</dd></div>
+</dl>
+<p class="ux-next"><strong>What I’d test next:</strong> Ask someone on a phone to find a character and open their profile without instructions. Watch where they hesitate before making another change.</p>
+</section>
+<article class="feature card">
+<div class="art wiki" aria-hidden="true"><div class="mock"><div class="mock-top"><i></i><i></i><i></i><b>CINEMATIC WIKI</b></div><div class="scene"><div class="ring"></div><strong>CINEMATIC<br>WIKI</strong><small>MARVEL · DC · MONSTERVERSE</small></div><div class="mock-tiles"><i></i><i></i><i></i></div></div></div>
+<div class="card-copy"><p class="eyebrow">FRONT-END DEVELOPMENT · FEB–NOV 2025</p><h3>Cinematic Wiki</h3><p>An interactive fan encyclopedia for Marvel, DC and the MonsterVerse. Each universe has its own theme and video intro. Character cards open detailed profiles, and FRIDAY adds a browser-based voice assistant.</p><p class="card-role"><strong>What I built:</strong> themed interfaces, character interactions, and the FRIDAY experience.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><div class="project-links"><a href="https://sanjay-rs-3355.github.io/Cinematic-Wiki/">Visit live site</a><a href="https://github.com/sanjay-rs-3355/Cinematic-Wiki">View source</a></div></div>
+</article>
+<div class="project-grid">
+<article class="card"><div class="art interview" aria-hidden="true"><div class="wave-title">SIMPLE INFO BOT</div><div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="wave-sub">TYPE OR SPEAK · WIKIPEDIA SUMMARIES</div></div><div class="card-copy"><p class="eyebrow">VOICE INTERFACE · MAY–SEP 2025</p><h3>Simple Info Bot</h3><p>A chatbot that accepts typed or spoken questions and retrieves Wikipedia summaries. It displays answers with animated text and can read them aloud.</p><p class="card-role"><strong>What I built:</strong> a typed and spoken question flow with animated, spoken answers.</p><ul class="tags"><li>Web development</li><li>Voice input</li><li>Speech synthesis</li></ul><details class="project-detail"><summary>Design notes</summary><div class="detail-body"><p><strong>Goal:</strong> Make a quick lookup possible whether someone prefers typing or speaking.</p><p><strong>Decision:</strong> I kept both inputs in one flow and provided the same answer as readable text and speech.</p></div></details><div class="project-links"><a href="https://github.com/sanjay-rs-3355/Simple-info-bot">View source</a></div></div></article>
+<article class="card"><div class="art venture" aria-hidden="true"><div class="venture-board"><div>Claim-Watch AI</div><div class="venture-row"><i></i><span>Claim submission</span><b>INPUT</b></div><div class="venture-row"><i></i><span>Risk assessment</span><b>REVIEW</b></div><div class="venture-row"><i></i><span>Fraud detection</span><b>RESULTS</b></div></div></div><div class="card-copy"><p class="eyebrow">TEAM PROJECT · FEB 2026</p><h3>Claim-Watch AI</h3><p>Our GenAI Forge hackathon team developed an insurance fraud detection platform using historical data and claim patterns.</p><p class="card-role"><strong>My role:</strong> built the claim submission, risk assessment, and results screens.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>Interface design</li></ul><details class="project-detail"><summary>Design notes</summary><div class="detail-body"><p><strong>Goal:</strong> Make it easy to move from submitting a claim to reviewing its result.</p><p><strong>My contribution:</strong> I built the front-end screens for the form, risk assessment, and results. This was a team project; I did not lead the fraud model.</p></div></details></div></article>
+</div>
+</section>
+<section id="about" class="about wrap" aria-labelledby="about-title"><div><p class="eyebrow">ABOUT ME</p><h2 id="about-title">Education &amp; skills</h2></div><div><p class="about-copy"><strong>B.Tech in Computer Technology</strong><br>Bannari Amman Institute of Technology, Erode<br>2023–2027</p><dl class="skills"><div><dt>Front end</dt><dd>HTML, CSS, JavaScript, responsive design</dd></div><div><dt>Programming</dt><dd>C, Python</dd></div><div><dt>Database</dt><dd>MySQL</dd></div></dl></div></section>
+<section class="wrap recognition" aria-labelledby="recognition-title"><div><p class="eyebrow">COMPETITIONS</p><h2 id="recognition-title">Hackathon work</h2></div><div class="recognition-list"><article><p class="eyebrow">GOOGLE AGENTIC AI · 2025</p><h3>KisanSaarthi</h3><p>Submitted a concept for a voice-based assistant that helps rural farmers make more informed agricultural decisions. Certified participant.</p></article><article><p class="eyebrow">GENAI FORGE · 2026</p><h3>Claim-Watch AI</h3><p>Certified participant at ICFAI Business School, Bangalore. Contributed to the team’s insurance fraud detection interface.</p></article></div></section>
+<aside class="wrap lab-panel" aria-labelledby="lab-title">
+  <div><p class="eyebrow">INTERACTION LAB</p><h2 id="lab-title">Iron Man vs. Doctor Doom</h2><p>Pick a rival to see their transformation and unlock a full portfolio theme. You can also switch themes anytime from the header.</p></div>
+  <a class="button ghost" href="?view=clash" id="lab-launch">Play the clash</a>
+</aside>
+<section id="contact" class="wrap contact" aria-labelledby="contact-title"><div class="contact-inner"><div><p class="eyebrow">CONTACT</p><h2 id="contact-title">Let’s connect</h2><p>See what I’m building or get in touch about a project.</p></div><div class="actions"><a class="button primary" href="https://www.linkedin.com/in/sanjay-r-66a27628b/">LinkedIn</a><a class="button ghost" href="https://github.com/sanjay-rs-3355">GitHub</a></div></div></section>
+</main>
+<footer class="wrap footer"><div><span>R.S. / Sanjay R. · Unofficial Marvel fan demo</span><div class="hero-clash-credits" aria-label="Clash art sources"><a href="https://github.com/sanjay-rs-3355/Cinematic-Wiki/blob/main/IMAGE_CREDITS.md">Iron Man image credits</a><a href="https://x.com/MarvelGames/status/568873154992590849">Superior Iron Man: Marvel Games</a><a href="https://www.sideshow.com/whats-new/dr-doom-premium-format-figure">Doctor Doom: Sideshow</a><a href="https://mondoshop.com/products/doctor-doom-soft-vinyl-figure-doom-god-emperor-variant">God Emperor Doom: Mondo</a></div></div><a href="#main">Back to top</a></footer>
+</body></html>

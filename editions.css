@@ -1,0 +1,55 @@
+.edition-control{display:flex;align-items:center;gap:8px}
+.edition-control label{color:var(--muted);font-weight:700;font-size:.82rem}
+.edition-control select{font:650 .88rem/1 system-ui;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:7px;min-height:42px;padding:0 9px}
+.edition-stamp{display:inline-flex;width:max-content;max-width:100%;margin-bottom:13px;padding:.36rem .7rem;border:1px solid var(--line);color:var(--accent);font:700 .75rem/1.4 ui-monospace,monospace;letter-spacing:.12em}
+html[data-victor=iron]:not(.duel-gated){--bg:#071122;--surface:#101d35;--line:#386291;--text:#edf8ff;--muted:#b9cde6;--accent:#82dcff;--button:#afeaff;--on:#07182b;--lightwash:#192d52;--dot:#79ddff}
+html[data-victor=iron]:not(.duel-gated) body{background:radial-gradient(ellipse at 80% 12%,#24599767,transparent 49rem),linear-gradient(#8fcfff10 1px,transparent 1px),linear-gradient(90deg,#8fcfff10 1px,transparent 1px),var(--bg);background-size:auto,32px 32px,32px 32px,auto}
+html[data-victor=iron] .page-hero{position:relative}
+html[data-victor=iron] .hero-message h1 em{color:#83e7ff}
+html[data-victor=iron] :is(.identity-panel,.identity-photo,.card,.button,.lab-panel,.ux-case,.contact-inner,.edition-control select){border-radius:2px}
+html[data-victor=iron] .identity-panel{border-color:#547a9d;background:linear-gradient(140deg,#21466d,#0b162b 68%);box-shadow:-7px 7px 0 #6ad9fd2f,inset 0 3px #97e5ff}
+html[data-victor=iron] .identity-photo{background:repeating-linear-gradient(0deg,#a4ddff16 0 1px,transparent 1px 22px),repeating-linear-gradient(90deg,#a4ddff16 0 1px,transparent 1px 22px),radial-gradient(circle,#33719b,#0d1630)}
+html[data-victor=iron] .identity-photo img{border-radius:3px}
+html[data-victor=iron] .identity-photo::before{border:1px dashed #89dfff;box-shadow:0 0 0 18px #8be0ff20}
+html[data-victor=iron] .lab-panel{background:linear-gradient(112deg,#122e53,#0b152b)}
+html[data-victor=iron] .edition-stamp{background:#6bdcff14;border-left:3px solid #77e8ff}
+html[data-victor=doom]:not(.duel-gated){--bg:#151911;--surface:#25271d;--line:#5f6045;--text:#f9efd9;--muted:#d1ccb9;--accent:#e4ce89;--button:#ecdaab;--on:#292312;--lightwash:#2a2c18;--dot:#e0c472}
+html[data-victor=doom]:not(.duel-gated) body{background:radial-gradient(ellipse at 75% 14%,#66674854,transparent 47rem),repeating-linear-gradient(112deg,transparent 0 81px,#ebd78e0b 82px 83px,transparent 84px 126px),var(--bg)}
+html[data-victor=doom] :is(h1,h2,h3){font-family:Georgia,'Times New Roman',serif;font-weight:600;letter-spacing:-.045em}
+html[data-victor=doom] .hero-message h1 em{color:#e4cc8b;font-style:italic}
+html[data-victor=doom] .identity-panel{border-color:#9b8857;background:linear-gradient(110deg,#363b23,#222014);border-radius:150px 150px 15px 15px;padding:13px;outline:1px solid #d8bc7429;outline-offset:4px}
+html[data-victor=doom] .identity-photo{border-color:#9b8857;border-radius:130px 130px 7px 7px;background:conic-gradient(from 20deg,#212b1c,#6e6244,#19291d,#62523c,#212b1c)}
+html[data-victor=doom] .identity-photo img{border-radius:50% 50% 5px 5px;border:2px solid #e2c68d}
+html[data-victor=doom] .identity-photo::before{border-color:#ebcf82;box-shadow:0 0 0 10px #151d1390,0 0 0 12px #b6a0646e}
+html[data-victor=doom] .identity-panel figcaption{text-align:center}
+html[data-victor=doom] :is(.button,.edition-control select){border-radius:999px}
+html[data-victor=doom] .lab-panel{background:linear-gradient(112deg,#24291b,#443c28 52%,#25271d)}
+html[data-victor=doom] .edition-stamp{border-color:#9b8857;background:#d9bb5d12;border-radius:99px}
+@media(max-width:700px){.top{height:auto;min-height:68px;gap:9px 14px;flex-wrap:wrap;padding-block:10px}.edition-control{margin-left:auto}.edition-control label{display:none}}
+@media(max-width:380px){.top nav{gap:12px}.top .motion{display:none}}
+/* Live-action-style stage: separate photo layers stay movable during the clash. */
+.duel-set{--art-width:min(56vw,705px);--horizon:57%;background:radial-gradient(ellipse at 28% 56%,#80372b,transparent 54%),radial-gradient(ellipse at 74% 57%,#255a49,transparent 53%),#070b11}
+.duelist{top:clamp(142px,23vh,242px);height:min(70vh,700px);aspect-ratio:auto}
+.duelist.iron{right:47%}
+.duelist.doom{left:47%}
+.duelist div{background-repeat:no-repeat}
+.iron .base{background-image:url(iron-man-hero.webp);background-size:auto 106%;background-position:51% 3%;transform:scaleX(-1);mask-image:radial-gradient(ellipse 67% 73% at 47% 46%,#000 38%,#000e 58%,transparent 82%);filter:brightness(.92)}
+.iron .ascended{background-image:url(stark-superior-render.webp);background-size:auto 110%;background-position:51% 3%;mask-image:radial-gradient(ellipse 70% 82% at 48% 44%,#000 42%,#000e 56%,transparent 82%)}
+.doom .base{background-image:url(doom-classic-render.webp);background-size:auto 177%;background-position:47% 0;mask-image:linear-gradient(to bottom,#000 72%,transparent 99%);filter:brightness(1.28) drop-shadow(0 0 26px #75e0a75c)}
+.doom .ascended{background-image:url(doom-emperor-render.webp);background-size:auto 150%;background-position:50% 3%;mask-image:radial-gradient(ellipse 57% 78% at 50% 44%,#000 43%,#000d 61%,transparent 86%);filter:brightness(1.13)}
+.duel-vignette{background:linear-gradient(0deg,#070a11 1%,#070a11bc 20%,transparent 57%,transparent 75%,#070a11e6 100%),linear-gradient(90deg,#070a1180,transparent 23%,transparent 76%,#070a1185)}
+.duel-set::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 45%,#fdcf7d1c 49%,#d6eec512 50%,transparent 54%);mix-blend-mode:screen;pointer-events:none}
+.hero-clash-credits{display:flex;flex-wrap:wrap;gap:5px 14px;margin-top:8px}
+.hero-clash-credits a{text-decoration:underline;text-underline-offset:3px}
+.interview-view .hero-clash-credits{display:none}
+@media(max-width:720px){
+ .duel-set{--art-width:62vw;--horizon:52%}
+ .duelist{top:clamp(158px,26vh,245px);height:clamp(220px,49vh,390px)}
+ .duelist.iron{right:45%}.duelist.doom{left:45%}
+ .iron .base{background-size:auto 85%;background-position:50% 0}
+ .iron .ascended{background-size:auto 83%;background-position:33% 0}
+ .doom .base{background-size:auto 135%;background-position:59% 0}
+ .doom .ascended{background-size:auto 110%;background-position:50% 0}
+}
+.iron .base,.iron .ascended,.doom .ascended{mask-image:radial-gradient(ellipse 68% 74% at 49% 46%,#000 38%,#000d 56%,transparent 85%),linear-gradient(to bottom,transparent,#000 6%,#000 71%,transparent 100%);mask-composite:intersect}
+html:not(.duel-gated) #hero-title:focus{outline:none}
